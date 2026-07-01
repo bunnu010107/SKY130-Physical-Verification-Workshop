@@ -1,0 +1,8 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1782901400
+<< m2 >>
+rect 100 100 300 300
+rect 400 100 600 300
+<< end >>

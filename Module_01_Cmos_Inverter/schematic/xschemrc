@@ -1,0 +1,6 @@
+# Xschem configuration for SKY130 Module 01
+set XSCHEM_LIBRARY_PATH /usr/local/share/pdk/sky130A/libs.tech/xschem
+set xschem_sky130_models /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
+set xschem_simulator ngspice
+set xschem_netlist_dir ../simulation
+set xschem_current_dir_path 1

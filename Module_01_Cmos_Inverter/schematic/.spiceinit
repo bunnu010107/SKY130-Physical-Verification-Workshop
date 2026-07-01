@@ -1,0 +1,7 @@
+set ngbehavior=hsa
+set ngstrict=1
+set num_threads=8
+set OpenMP_ver=4
+set skywater_models=/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
+set skywater_tt=/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+set xschem_lib=/usr/local/share/pdk/sky130A/libs.tech/xschem

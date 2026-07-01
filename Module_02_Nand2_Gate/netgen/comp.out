@@ -1,0 +1,22 @@
+Subcircuit summary:
+Circuit 1: nand2_sky130                      |Circuit 2: nand2_sky130                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                        
+Number of nets: 5                          |Number of nets: 5                           
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: nand2_sky130                      |Circuit 2: nand2_sky130                      
+-------------------------------------------|-------------------------------------------
+VY                                         |VY                                         
+VA                                         |VA                                         
+VB                                         |VB                                         
+VGND                                       |VPWR **Mismatch**                            
+VPWR                                       |VGND **Mismatch**                            
+---------------------------------------------------------------------------------------
+Cell pin lists for nand2_sky130 and nand2_sky130 altered to match.
+Cells failed matching, or top level cell failed pin matching.

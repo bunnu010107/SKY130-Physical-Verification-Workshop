@@ -1,0 +1,47 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1782900100
+<< error_s >>
+rect 824 1231 1063 1232
+rect 852 1203 1091 1204
+<< metal1 >>
+rect 964 1680 1164 1816
+rect 554 1342 1606 1680
+rect 487 1231 1063 1289
+rect 487 876 545 1231
+rect 1338 1204 1606 1342
+rect 852 1150 1606 1204
+rect 1534 970 1640 972
+rect 854 908 1640 970
+rect 487 818 1220 876
+rect 487 626 545 818
+rect 224 426 545 626
+rect 487 -161 545 426
+rect 1334 541 1540 908
+rect 1478 598 1678 634
+rect 1478 541 1679 598
+rect 1334 435 1679 541
+rect 487 -319 1057 -161
+rect 487 -593 545 -319
+rect 1334 -360 1540 435
+rect 1478 434 1679 435
+rect 866 -400 1540 -360
+rect 866 -404 1532 -400
+rect 960 -538 1460 -510
+rect 487 -651 1153 -593
+rect 1422 -706 1460 -538
+rect 728 -1000 1462 -706
+rect 962 -1164 1162 -1000
+<< labels >>
+flabel metal1 224 426 424 626 0 FreeSans 256 0 0 0 VA
+port 0 nsew
+flabel metal1 1478 434 1678 634 0 FreeSans 256 0 0 0 VY
+port 3 nsew
+flabel metal1 962 -1164 1162 -964 0 FreeSans 256 0 0 0 VGND
+port 2 nsew
+flabel metal1 964 1616 1164 1816 0 FreeSans 256 0 0 0 VPWR
+port 1 nsew
+flabel metal1 487 -161 687 39 0 FreeSans 256 0 0 0 VB
+port 4 nsew
+<< end >>

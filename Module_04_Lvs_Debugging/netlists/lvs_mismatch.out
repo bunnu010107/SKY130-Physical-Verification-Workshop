@@ -1,0 +1,23 @@
+Subcircuit pins:
+Circuit 1: cell1                        |Circuit 2: cell1                        
+-------------------------------------------|-------------------------------------------
+A                                          |A                                           
+B                                          |B                                           
+C                                          |D **Mismatch**                            
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cell1 and cell1 are equivalent.
+Class top:  Merged 6 devices.
+
+Subcircuit summary:
+Circuit 1: top                           |Circuit 2: top                           
+-------------------------------------------|-------------------------------------------
+cell1 (1)                                  |cell1 (1)                                  
+Number of devices: 1                       |Number of devices: 1                        
+Number of nets: 3                          |Number of nets: 3                           
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Proxy pins added to Circuit 1: C
+Proxy pins added to Circuit 2: D

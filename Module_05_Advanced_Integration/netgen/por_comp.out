@@ -1,0 +1,23 @@
+Subcircuit summary:
+Circuit 1: por_core_sky130                |Circuit 2: por_core_sky130                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+sky130_fd_pr__res_xhigh_po_0p69 (1)         |sky130_fd_pr__res_xhigh_po_0p69 (1)         
+Number of devices: 5                       |Number of devices: 5                        
+Number of nets: 6                          |Number of nets: 6                           
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: por_core_sky130                 |Circuit 2: por_core_sky130                 
+-------------------------------------------|-------------------------------------------
+vpor                                       |vpor                                       
+vin                                        |vin                                        
+rc_node                                    |rc_node                                    
+VGND                                       |VPWR **Mismatch**                            
+VPWR                                       |VGND **Mismatch**                            
+---------------------------------------------------------------------------------------
+Cell pin lists for por_core_sky130 and por_core_sky130 altered to match.
+Cells failed matching, or top level cell failed pin matching.

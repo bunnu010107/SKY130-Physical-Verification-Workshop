@@ -1,0 +1,4 @@
+# Magic configuration for SKY130 Module 02
+set VLSI_HOME /usr/local/share/pdk
+set tech $VLSI_HOME/sky130A/libs.tech/magic/sky130A.tech
+set GDS_COMPAT 1

@@ -1,0 +1,10 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1782901300
+<< m1 >>
+rect 100 100 120 120
+rect 125 100 145 120
+<< via1 >>
+rect 110 110 130 130
+<< end >>
